@@ -1,21 +1,28 @@
 # 📖 Korean-Bible-1961-KRV (1961년 개역한글 성경)
 
 [![Language](https://img.shields.io/badge/Language-Korean-blue.svg)](https://en.wikipedia.org/wiki/Bible_translations_into_Korean)
-[![License](https://img.shields.io/badge/License-Public_Domain-green.svg)](https://www.bskorea.or.kr/bbs/board.php?bo_table=copyright_faq&wr_id=5)
+[![License](https://img.shields.io/badge/License-See_Source_Notice-green.svg)](https://www.bskorea.or.kr/bbs/board.php?bo_table=copyright_faq&wr_id=5)
 
-This repository provides the **1961 Korean Revised Version (KRV) Bible** in digital format (JSON). The data is strictly based on the standards of the **Bible Society of Korea (BSK)** and has been rigorously cross-validated for maximum integrity.
+This repository provides the **1961 Korean Revised Version (KRV) Bible** in digital format (JSON). The data has been reviewed against publicly accessible Bible Society of Korea (BSK) reference pages and other comparison sources for cross-verification.
 
 ---
 
 ## 🇰🇷 데이터 개요 (Korean Overview)
 
-본 데이터셋은 1961년 판 개역한글 성경의 디지털 자료입니다. 2026년 3월 기준, 대한성서공회(BSK) 공식 데이터와의 1:1 전수 대조 시 **오차율 0%**를 기록하였습니다. 또한 외부 자료(HolyBible)와도 1:1 전수 대조를 하여 **오차율 0.00736%**를 기록한 신뢰 할 수 있는 자료입니다. (상세 근거는 [교차 검증 리포트](docs/validation_report.md)를 참조하십시오.)
+본 데이터셋은 1961년 판 개역한글 성경의 디지털 자료입니다. 2026년 3월 기준, 대한성서공회 공식 웹 화면에서 공개적으로 확인 가능한 개역한글 기준 자료와 장·절 및 본문을 비교·대조하여 주요 누락 여부를 검증했습니다. 또한 외부 자료(HolyBible)와의 차이 후보를 분류한 과거 검수 기록이 있습니다. 계산 기준이 명확하지 않은 과거 백분율은 정확도 지표로 사용하지 않습니다. (범위와 한계는 [교차 검증 리포트](docs/validation_report.md)를 참조하십시오.)
+
+본 데이터셋은 AI의 도움을 받아 기존에 정리한 데이터를 검토하는 과정에서, 정확성 확인을 위해 대한성서공회의 공개적으로 확인 가능한 개역한글 1961 기준 자료를 비교·대조 및 검수 기준으로만 참조하였습니다.
+
+위 비교 결과는 당시 공개 웹 화면과 비교 자료의 표시·좌표·정규화 정책에
+한정된 검수 기록입니다. 대한성서공회 공식 원문과의 동일성, 무오류 또는
+공식 정본 지위를 보증하는 문서가 아니며, 외부 사이트의 원문·HTML·JSON
+캐시는 이 저장소에 포함하지 않습니다.
 
 ### ✨ 주요 특징 (Key Features)
 
-- **완벽한 정합성 (Structural Integrity)**: 66권, 1,189장, 31,102절의 성경 표준 구조를 100% 충족합니다.
-- **고어 완벽 보존 (Archaic Language Preservation)**: '쁄라', '맟도록', '하살마웻' 등 인코딩 문제로 깨지기 쉬운 고어 표기가 유니코드(UTF-8)로 정확하게 보존되어 있습니다.
-- **검증된 정확도 (Verified Accuracy)**: 대조 검증을 통해 오타 및 누락이 없음을 확증하였습니다.
+- **구조 정합성 (Structural Integrity)**: 66권, 1,189장, 31,102절 구조를 유지합니다.
+- **고어 표기 보존 (Archaic Language Preservation)**: '쁄라', '맟도록', '하살마웻' 등 인코딩 문제로 깨지기 쉬운 고어 표기가 유니코드(UTF-8)로 보존되어 있습니다.
+- **검증 이력 (Verification Record)**: 공개 기준 자료와의 비교·대조를 통해 구조 및 본문 차이 후보를 검토했습니다.
 
 ---
 
@@ -38,7 +45,9 @@ This repository provides the **1961 Korean Revised Version (KRV) Bible** in digi
 
 ## ⚖️ 저작권 및 이용 안내 (Copyright & License)
 
-『성경전서 개역한글판』의 저작재산권 보호기간은 50년(2013년 이후 70년)이 경과되어 **저작권료 지급 없이 자유롭게 사용이 가능**합니다. (출처: [대한성서공회 공지](https://www.bskorea.or.kr/bbs/board.php?bo_table=copyright_faq&wr_id=5))
+대한성서공회는 『성경전서 개역한글판』의 이용 가능 범위와 저작권 관련
+사항을 공지하고 있습니다. 실제 이용·배포 전에는 [대한성서공회 공지](https://www.bskorea.or.kr/bbs/board.php?bo_table=copyright_faq&wr_id=5)의
+최신 안내와 적용 범위를 직접 확인해야 합니다.
 
 단, 사용 시 아래의 인격저작권을 준수해주시기 바랍니다:
 
